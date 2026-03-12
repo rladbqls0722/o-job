@@ -1,0 +1,366 @@
+/* pages.css - Additional page-level styles */
+
+/* Job Detail Page */
+.job-detail-hero {
+  position: relative;
+  height: 200px;
+  background: var(--primary-gradient);
+  display: flex;
+  align-items: flex-end;
+  padding: var(--space-lg);
+}
+
+.job-detail-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.4), transparent);
+}
+
+.job-detail-back {
+  position: absolute;
+  top: var(--space-md);
+  left: var(--space-md);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(8px);
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.job-detail-company-logo {
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius-md);
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  position: relative;
+  z-index: 2;
+  box-shadow: var(--shadow-md);
+}
+
+.job-detail-content {
+  padding: var(--space-lg);
+}
+
+.job-detail-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gray-800);
+  margin-bottom: 4px;
+}
+
+.job-detail-company-name {
+  font-size: 15px;
+  color: var(--gray-500);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.job-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: var(--space-md);
+}
+
+.meta-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  background: var(--gray-50);
+  border-radius: var(--radius-xl);
+  font-size: 13px;
+  color: var(--gray-600);
+}
+
+.meta-tag-icon {
+  font-size: 14px;
+}
+
+.job-detail-section {
+  margin-top: var(--space-lg);
+}
+
+.job-detail-section-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: var(--space-sm);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.job-detail-list {
+  list-style: none;
+}
+
+.job-detail-list li {
+  padding: 6px 0;
+  font-size: 14px;
+  color: var(--gray-600);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.job-detail-list li::before {
+  content: '•';
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.job-detail-bottom {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  padding: var(--space-md);
+  background: var(--white);
+  border-top: 1px solid var(--gray-100);
+  display: flex;
+  gap: var(--space-sm);
+  z-index: 50;
+}
+
+/* Talent Search */
+.talent-card {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-md);
+  margin: 0 var(--space-md) var(--space-sm);
+  background: var(--white);
+}
+
+.talent-locked {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 12px;
+  background: var(--gray-50);
+  border-radius: var(--radius-sm);
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.talent-locked:hover {
+  background: var(--primary-bg);
+}
+
+.talent-locked-text {
+  font-size: 9px;
+  color: var(--gray-500);
+  margin-top: 2px;
+  font-weight: 600;
+}
+
+/* Admin Page */
+.admin-company-card {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-md);
+  margin: 0 var(--space-md) var(--space-sm);
+}
+
+.admin-actions {
+  display: flex;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+/* Application Status */
+.app-status-card {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--gray-100);
+  border-radius: var(--radius-md);
+  margin: 0 var(--space-md) var(--space-sm);
+}
+
+.app-status-badge {
+  padding: 4px 10px;
+  border-radius: var(--radius-xl);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.status-applied { background: #E3F2FD; color: #1565C0; }
+.status-reviewing { background: #FFF3E0; color: #E65100; }
+.status-interview { background: #F3E5F5; color: #7B1FA2; }
+.status-accepted { background: #E8F5E9; color: #2E7D32; }
+.status-rejected { background: #FFEBEE; color: #C62828; }
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: var(--space-md);
+  padding: 10px 16px;
+  background: var(--gray-50);
+  border-radius: var(--radius-xl);
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.search-bar:focus-within {
+  border-color: var(--primary);
+  background: var(--white);
+}
+
+.search-bar-icon {
+  font-size: 18px;
+  color: var(--gray-400);
+  flex-shrink: 0;
+}
+
+.search-bar input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-family: var(--font);
+  font-size: 15px;
+  color: var(--gray-800);
+  outline: none;
+}
+
+.search-bar input::placeholder {
+  color: var(--gray-400);
+}
+
+.search-filter-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: white;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Notification Panel */
+.notif-panel {
+  padding: var(--space-md);
+}
+
+.notif-item {
+  display: flex;
+  gap: var(--space-md);
+  padding: var(--space-md);
+  border-bottom: 1px solid var(--gray-50);
+  transition: background 0.15s;
+}
+
+.notif-item.unread {
+  background: var(--primary-bg);
+}
+
+.notif-icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.notif-icon-orange { background: var(--primary-bg); }
+.notif-icon-green { background: #E8F5E9; }
+.notif-icon-blue { background: #E3F2FD; }
+
+.notif-text {
+  font-size: 13px;
+  color: var(--gray-700);
+  line-height: 1.4;
+}
+
+.notif-time {
+  font-size: 11px;
+  color: var(--gray-400);
+  margin-top: 4px;
+}
+
+/* Points display */
+.points-display {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: var(--primary-bg);
+  border-radius: var(--radius-xl);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+/* Camera capture */
+.camera-capture {
+  width: 100%;
+  height: 240px;
+  background: var(--gray-800);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  gap: var(--space-sm);
+  overflow: hidden;
+  position: relative;
+}
+
+.camera-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.camera-face-guide {
+  width: 160px;
+  height: 200px;
+  border: 2px dashed rgba(255,255,255,0.6);
+  border-radius: 50% 50% 50% 50%;
+}
+
+.camera-btn {
+  position: absolute;
+  bottom: 16px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: white;
+  border: 4px solid var(--primary);
+  cursor: pointer;
+}
